@@ -36,7 +36,7 @@
 
 1. **Clone the repo**:
 ```bash
-git clone https://github.com/DalleDai/Interlink-Bot.git
+git clone https://github.com/DalleDaiHQ/Interlink-Bot.git
 cd Interlink-Bot
 ```
 
@@ -45,17 +45,8 @@ cd Interlink-Bot
 npm install
 ```
 
-3. **Set up your accounts**:
-Create a file called `accounts.txt` in the root directory with your Interlink account info.
-
-```
-email1@example.com:passcode1
-email2@example.com:passcode2
-email3@example.com:passcode3
-```
-
-4. **Set up proxies (optional but recommended)**:
-Create a file called `proxies.txt` in this format (one proxy per line):
+3. **Set up proxies (optional but recommended)**:
+Create a file called `proxies.txt` in the root directory, one proxy per line:
 
 ```
 http://ip:port:user:pass
@@ -63,7 +54,7 @@ socks5://ip:port
 ip:port:user:pass
 ```
 
-Each account will be assigned a proxy in order.
+Each account is assigned a proxy in order. Leave the file empty to run without proxies.
 
 ---
 
@@ -83,16 +74,16 @@ You’ll be prompted for:
 - OTP (check your email inbox)
 
 Once done:
-✅ JWT token will be saved automatically in `tokens/` folder  
+✅ Your session is saved in `token.txt` (plus `mini_token.txt` and `device.txt`)  
 ✅ You won’t be asked again unless the token expires
 
 ---
 
 ## 🔄 How It Works
 
-1. Loads all accounts from `accounts.txt`
-2. Rotates proxies (if provided)
-3. Logs in and saves tokens in `tokens/` directory
+1. Reuses the saved session in `token.txt`, `mini_token.txt` and `device.txt`
+2. Rotates proxies from `proxies.txt` (if provided)
+3. On a new account, prompts for your login and saves the session
 4. Checks if claim is available
 5. Automatically claims tokens if eligible
 6. Starts countdown for next eligible time (4 hours)
@@ -138,7 +129,7 @@ Licensed under the MIT License – see the LICENSE file.
 
 ## 🧑‍💻 Contributors
 
-- Developed by [cryptodai3](https://t.me/cryptodai3)
+- Developed by [DalleDai](https://t.me/dalle_dai)
 - Supported by the Web3 farming community 💚
 
 ---
