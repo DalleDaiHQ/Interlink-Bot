@@ -129,7 +129,7 @@ Licensed under the MIT License – see the LICENSE file.
 
 ## 🧑‍💻 Contributors
 
-- Developed by [DalleDai](https://t.me/dalle_dai)
+- Developed by [DalleDai](https://t.me/DalleDai)
 - Supported by the Web3 farming community 💚
 
 ---
